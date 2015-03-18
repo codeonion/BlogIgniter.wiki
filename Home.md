@@ -5,11 +5,12 @@ This is a blogging platform made in Codeigntier. Here is how it is planned to wo
 
 **Registration**
 
-1. On first use, setup will run.
+0. blog_setup controller shall be manually run for the first time.
+1. On use, setup will run.
 2. Setup will take Database name from User.
 3. Upon correct Database name, setup will ask user profile information.
 4. Upon Submission, setup will create tables, provide user with Admin rights to the software CMS.
-
+*. blog_setup controller file MUST be deleted
 
 **Account Management**
 
