@@ -1,8 +1,6 @@
 Welcome to the BlogIgniter wiki!
 
-This is a blogging platform made in Codeigntier.
-
-Here is how it is supposed to work.
+This is a blogging platform made in Codeigntier. Here is how it is planned to work.
 
 
 **Registration**
