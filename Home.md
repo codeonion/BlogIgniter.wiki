@@ -15,36 +15,25 @@ Here is how it is supposed to work.
 
 **Account Management**
 
-User can Log into the the CMS
-
-User can Log out of the CMS
-
-_Can user be deleted?_
-
-More sub admins can be created
+1. User can Log into the the CMS
+2. User can Log out of the CMS
+3. _Can user be deleted?_
+4. More sub admins can be created
 
 
 **CMS**
 
-Add new post
-
-Edit post
-
-Post Revisions
-
-Save Draft Post
-
-Publish Post
-
-Edit Published post
-
-Delete Post to Trash
-
-Delete Post Permanently
+1. Add new post
+2. Edit post
+3. Post Revisions
+4. Save Draft Post
+5. Publish Post
+6. Edit Published post
+7. Delete Post to Trash
+8. Delete Post Permanently
 
 
 **Blog Design**
 
-Theme System (Open for Discussion)
-
-Layout System (Open for Discussion)
+1. Theme System (Open for Discussion)
+2. Layout System (Open for Discussion)
