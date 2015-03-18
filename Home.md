@@ -5,6 +5,8 @@ This is a blogging platform made in Codeigntier.
 Here is how it is supposed to work.
 
 **Registration **
+
+
 1. On first use, setup will run.
  
 2. Setup will take Database name from User.
