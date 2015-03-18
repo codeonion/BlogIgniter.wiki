@@ -27,15 +27,15 @@ _Can user be deleted?_
 More sub admins can be created
 
 
-**CMS**
-Add new post
-Edit post
-Post Revisions
-Save Draft Post
-Publish Post
-Edit Published post
-Delete Post to Trash
-Delete Post Permanently
+`**CMS**`
+`Add new post`
+`Edit post`
+`Post Revisions`
+`Save Draft Post`
+`Publish Post`
+`Edit Published post`
+`Delete Post to Trash`
+`Delete Post Permanently`
 
 **Blog Design**
 Theme System (Open for Discussion)
