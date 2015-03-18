@@ -4,8 +4,8 @@ This is a blogging platform made in Codeigntier.
 
 Here is how it is supposed to work.
 
-**Registration **
 
+**Registration**
 
 1. On first use, setup will run.
  
@@ -17,10 +17,15 @@ Here is how it is supposed to work.
 
 
 **Account Management**
+
 User can Log into the the CMS
+
 User can Log out of the CMS
+
 _Can user be deleted?_
+
 More sub admins can be created
+
 
 **CMS**
 Add new post
